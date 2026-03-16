@@ -1,0 +1,395 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    
+}
+a{
+    text-decoration: none;
+}
+
+/* Header */
+.header-dev{
+    background-color:#4B2E1E;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-dev .logo{
+    margin: 10px 30px;
+    
+}
+.header-dev .logo a{
+color: white;
+    font-family: 'Playfair Display', serif;
+}
+.header-dev .nav{
+    display: flex;
+    gap: 20px;
+    margin: 10px 30px;
+     
+}
+.header-dev .nav a{
+     color: white;
+     cursor: pointer;
+     
+}
+.header-dev .nav a:hover{
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    text-decoration-thickness: 2px;
+}
+
+
+/* hero */
+.hero-div{
+    
+    position: relative;
+ 
+}
+.hero-div::before{
+    content: " ";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(/imgs/photo_2026-03-15_02-13-29.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    filter: blur(2px);
+    z-index: -1;
+}
+
+
+.h1{
+    color: white;
+   
+    position: absolute;
+    left:38%;
+    top:12%;
+}
+
+.hero .btn{
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero .btns{
+
+    margin: 120px;
+    text-align: center;
+    background-color:#4B2E1E;
+    font-weight: 600;
+    border-color: #f8f3f3;
+    padding: 10px 30px;
+    color: white;
+    border-width: 1px;
+    cursor: pointer;
+}
+.hero button:hover{
+    
+    background-color: #7a4427;
+}
+
+/* Menu */
+.text{
+    color: #4B2E1E;
+    font-size: 30px;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    position: relative;
+}
+.text::before,.text::after{
+    content: " ";
+    width: 30px;
+    height: 1px;
+    background-color: #4B2E1E;
+    margin: 10px;
+}
+.holder{
+    display:grid;
+   
+    grid-template-columns: repeat(auto-fill ,minmax(250px , 1fr));
+ 
+    gap: 15px;
+    width: 100%;
+    
+   
+ 
+}
+.menu-div{
+    width: 100%;
+    padding: 0 150px;
+}
+
+
+.box img{
+  width: 100%;
+  height: 160px;
+  
+  
+}
+.box{
+    background-color:#4B2E1E; 
+    text-align: center;
+    color: #f8f3f3;
+    font-size: 20px;
+    font-weight: 500;
+    width: 100%;
+    height: 300px;
+    
+    
+}
+.box span{
+   display: block;
+   margin-top: 6px;
+   margin-bottom: 5px;
+   
+}
+.box .btns{
+    text-align: center;
+    background-color: #7a4427;
+    font-weight: 600;
+    border-color: #f8f3f3;
+    padding: 10px 30px;
+    color: white;
+    border-width: 1px;
+    cursor: pointer;
+    
+}
+
+.box p{
+    text-decoration:underline;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 1px;
+    text-decoration-style: dashed;
+}
+.box .btns:hover{
+    background-color: #5a2a10;
+}
+
+
+/* content us */
+.holder-con{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    background-color: #8f533084;
+    height: 100px;
+}
+.box-con{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+@media (min-width: 768px) and (max-width: 992px) {
+  .holder-con{
+    
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+} 
+}
+.left{
+    display: flex;
+    color: #373737;
+    justify-content: center;
+    align-items: center;
+}
+.right{
+    color: #321506;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.top-img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.bottom{
+    background-color: #321506;
+    color: #e9e3e3;
+    text-align: center;
+}
+
+
+
+@media screen and (max-width: 992px) {
+    .header-dev {
+        padding: 10px 20px;
+    }
+    
+    .h1 {
+        left: 50%;
+        transform: translateX(-50%);
+        width: 90%;
+        text-align: center;
+        font-size: 2.5rem;
+    }
+    
+    .hero .btns {
+        margin: 100px 0 0;
+    }
+    
+    .menu-div {
+        padding: 0 50px;
+    }
+    
+    .holder-con {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 20px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .header-dev {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    
+    .header-dev .nav {
+        margin: 5px 0;
+    }
+    
+    .header-dev .nav ul {
+        gap: 15px;
+    }
+    
+    .h1 {
+        font-size: 2rem;
+        left: 50%;
+        top: 15%;
+        width: 90%;
+    }
+    
+    .hero .btns {
+        margin: 80px 0 0;
+        padding: 8px 20px;
+    }
+    
+    .menu-div {
+        padding: 0 20px;
+    }
+    
+    .text {
+        font-size: 24px;
+    }
+    
+    .text::before,
+    .text::after {
+        width: 20px;
+    }
+    
+    .holder {
+        gap: 10px;
+    }
+    
+    .box {
+        height: auto;
+        padding-bottom: 15px;
+    }
+    
+    .box img {
+        height: 140px;
+    }
+    
+    .holder-con {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        gap: 15px;
+    }
+    
+    .box-con {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    .header-dev .logo a h1 {
+        font-size: 1.5rem;
+    }
+    
+    .header-dev .nav ul {
+        gap: 10px;
+    }
+    
+    .header-dev .nav a {
+        font-size: 0.9rem;
+    }
+    
+    .h1 {
+        font-size: 1.5rem;
+        top: 10%;
+    }
+    
+    .hero .btns {
+        margin: 60px 0 0;
+        padding: 6px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .text {
+        font-size: 20px;
+    }
+    
+    .text::before,
+    .text::after {
+        width: 15px;
+        margin: 5px;
+    }
+    
+    .box p {
+        font-size: 1rem;
+    }
+    
+    .box span {
+        font-size: 1rem;
+    }
+    
+    .box .btns {
+        padding: 6px 15px;
+        font-size: 0.8rem;
+    }
+    
+    .holder-con {
+        padding: 15px;
+    }
+    
+    .left {
+        font-size: 0.9rem;
+    }
+    
+    .right {
+        font-size: 0.9rem;
+    }
+    
+    .bottom {
+        font-size: 0.8rem;
+        padding: 15px;
+    }
+}
+
+
+@media screen and (min-height: 800px) and (max-width: 768px) {
+    .hero-div {
+        height: 400px;
+    }
+    
+    .h1 {
+        top: 20%;
+    }
+}
